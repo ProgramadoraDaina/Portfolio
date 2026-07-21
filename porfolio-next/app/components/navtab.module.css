@@ -1,0 +1,34 @@
+.navtab {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: #d67797;
+    padding: 15px 0;
+}
+
+.nav-list {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-list a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-list li {
+    font-family: Garamond, serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 1.4rem;
+    letter-spacing: 0.09em;
+}
+
+.nav-list a:hover {
+    color: #38bdf8;
+}
