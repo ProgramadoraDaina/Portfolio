@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { ChangeEvent, FormEvent } from "react";
+import style from "./contact.module.css";
 
 interface FormData {
   nombre: string;
@@ -63,19 +64,19 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="contact-page">
-      <div className="contact-container">
-        <h1 className="contact-title">
+    <div className={style["contact-page"]}>
+      <div className={style["contact-container"]}>
+        <h1 className={style["contact-title"]}>
           Contact Me
         </h1>
 
-        <p className="contact-subtitle">
+        <p className={style["contact-subtitle"]}>
           Have a project in mind? Let's talk.
         </p>
 
         <form
           onSubmit={handleSubmit}
-          className="contact-form"
+          className={style["contact-form"]}
         >
           <input
             type="text"
@@ -84,7 +85,7 @@ export default function ContactPage() {
             value={form.nombre}
             onChange={handleChange}
             required
-            className="contact-input"
+            className={style["contact-input"]}
           />
 
           <input
@@ -94,7 +95,7 @@ export default function ContactPage() {
             value={form.email}
             onChange={handleChange}
             required
-            className="contact-input"
+            className={style["contact-input"]}
           />
 
           <textarea
@@ -104,20 +105,20 @@ export default function ContactPage() {
             value={form.mensaje}
             onChange={handleChange}
             required
-            className="contact-textarea"
+            className={style["contact-textarea"]}
           />
 
           <button
             type="submit"
             disabled={cargando}
-            className="contact-button"
+            className={style["contact-button"]}
           >
             {cargando ? "Sending..." : "Send Message"}
           </button>
         </form>
 
         {enviado && (
-          <p className="contact-success">
+          <p className={style["contact-success"]}>
             ✅ Message sent successfully!
           </p>
         )}
